@@ -1,0 +1,387 @@
+{
+  "info": {
+    "_postman_id": "ad61359d-0de5-4ae0-9849-265cc9144c9b",
+    "name": "teste_fedCorp",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61017952",
+    "_collection_link": "https://go.postman.co/collection/61017952-ad61359d-0de5-4ae0-9849-265cc9144c9b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Administradoras",
+      "item": [
+        {
+          "name": "GetAdministradoras",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/administradoras",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "administradoras"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetAdministradoraById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/administradoras/2",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "administradoras",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PostAdministradora",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"razao_social\": \"Administradora Teste_1\",\r\n    \"cnpj\": \"52345896000144\",\r\n    \"email\": \"email1@email.com\",\r\n    \"telefone\": \"11999999999\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/administradoras",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "administradoras"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PutAdministradora",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"razao_social\": \"Administradora Teste 1 Atualizada\",\r\n    \"email\": \"email_atualizado@email.com\",\r\n    \"telefone\": \"11911111111\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/administradoras/1",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "administradoras",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DeleteAdministradora",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"razao_social\": \"Administradora Teste 1\",\r\n    \"cnpj\": \"18353969000101\",\r\n    \"email\": \"email@email.com\",\r\n    \"telefone\": \"11111111111\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/administradoras/1",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "administradoras",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetAdministradoraByIdDetalhes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/administradoras/1/detalhes",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "administradoras",
+                "1",
+                "detalhes"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Condominios",
+      "item": [
+        {
+          "name": "GetCondominios",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/condominios",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "condominios"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetCondominioById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/condominios/1",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "condominios",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PostCondominio",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Condominio Teste 2\",\r\n    \"cnpj\": \"16585848000160\",\r\n    \"endereco\": \"endereco Teste 2\",\r\n    \"cidade\": \"cidade teste 2\",\r\n    \"uf\": \"sp\",\r\n    \"administradora_id\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/condominios",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "condominios"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PutCondominio",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nome\": \"Condominio Teste 6\",\r\n    \"endereco\": \"endereco Teste 6\",\r\n    \"cidade\": \"cidade teste 6\",\r\n    \"uf\": \"mg\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/condominios/6",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "condominios",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DeleteCondominio",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"razao_social\": \"Administradora Teste 1\",\r\n    \"cnpj\": \"18353969000101\",\r\n    \"email\": \"email@email.com\",\r\n    \"telefone\": \"11111111111\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/condominios/11",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "condominios",
+                "11"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Colaboradores",
+      "item": [
+        {
+          "name": "GetColaboradores",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/colaboradores",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "colaboradores"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetColaboradorByID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/colaboradores/1",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "colaboradores",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DeleteColaborador",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url_base}}/colaboradores/3",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "colaboradores",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PutColaborador",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nome\": \"Colaborador Teste 3\",\r\n  \"email\": \"email3@email.com\",\r\n  \"cargo\": \"cargo teste 3\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/colaboradores/3",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "colaboradores",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PostColaboradores",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nome\": \"Colaborador Teste 3\",\r\n  \"cpf\": \"16773525071\",\r\n  \"email\": \"email9@email.com\",\r\n  \"cargo\": \"cargo teste 3\",\r\n  \"data_admissao\": \"2025-03-03\",\r\n  \"administradora_id\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url_base}}/colaboradores",
+              "host": [
+                "{{url_base}}"
+              ],
+              "path": [
+                "colaboradores"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "url_base",
+      "value": ""
+    }
+  ]
+}
